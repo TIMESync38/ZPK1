@@ -17,4 +17,4 @@ Design goals:
 ## Install
 
 ```bash
-npm i zpk1
+npm i zpk1-protocol
