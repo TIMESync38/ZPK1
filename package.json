@@ -1,5 +1,5 @@
 {
-  "name": "zpk1",
+  "name": "zpk1-protocol",
   "version": "0.1.0",
   "description": "Strict parser, validator, and packer for the ZPK1 packed payload protocol.",
   "type": "module",
