@@ -1,0 +1,40 @@
+{
+  "name": "zpk1",
+  "version": "0.1.0",
+  "description": "Strict parser, validator, and packer for the ZPK1 packed payload protocol.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run test && npm run build"
+  },
+  "keywords": [
+    "zpk1",
+    "protocol",
+    "validator",
+    "attestation",
+    "timestamp",
+    "zeus",
+    "hash"
+  ],
+  "author": "Drew",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
